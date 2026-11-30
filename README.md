@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**538 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**536 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>538 open roles</sub>
+<sub>536 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -511,8 +511,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Hammond Power Solutions** | Manufacturing Engineering, Intern | Guelph, ON | — | Sep 2 | [Apply ↗](https://coawp.com/go/2e1f7b6f-8d56-4631-a29b-525cd912c00c?from=github-engineering) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Product Development Engineering, Co-op | Vancouver, BC | Winter 2027<br><sub>8, 12 or 16 months</sub> | Sep 1 | [Apply ↗](https://coawp.com/go/85481485-a43a-4539-b937-dc50e60b8e69?from=github-engineering) |
 | **Magna** | Industrial Engineering – Material Flow, Co-op | Milton, ON | — | Sep 1 | [Apply ↗](https://coawp.com/go/4965f5e8-22ca-4e99-8910-324227af1f97?from=github-engineering) |
-| **Fleetway** | Engineering, Co-op | Chipman, NB<br>Nova Scotia<br><sub>+4 more</sub> | Winter 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/58a034a5-46ad-4302-af0c-e06eaf43073e?from=github-engineering) |
-| **J.D. Irving** | Engineering, Co-op | Chipman, NB<br>Nova Scotia<br><sub>+4 more</sub> | Winter 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/e569c9fd-1658-4395-a4f6-d1b5a5738546?from=github-engineering) |
 | **Westmoreland Mining** | Engineering, Co-op | Estevan, SK | Winter 2027<br><sub>4 months</sub> | Aug 27 | [Apply ↗](https://coawp.com/go/5151dd57-914f-417e-963e-9eb61172d228?from=github-engineering) |
 | **Fleetway** | Mechanical Engineering, Intern | Saint John, NB | Winter 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/c8bfd802-abe4-43db-a3cb-72f14606b0ce?from=github-engineering) |
 | **J.D. Irving** | Mechanical Engineering, Intern | Saint John, NB | Winter 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/8d7ff79e-a956-4751-b30b-16f9d4bf33d5?from=github-engineering) |
