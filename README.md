@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**536 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**539 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -13,14 +13,21 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>536 open roles</sub>
+<sub>539 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **WSP** | Civil Engineering, Intern | Rouyn-Noranda, QC<br>Amos, QC<br><sub>+1 more</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/056fe5d4-39b5-4c49-b80d-bf8d7c039ed0?from=github-engineering) |
+| **Urban Systems** | Transportation Engineering, Co-op | Calgary, AB | Summer 2027<br><sub>12 or 16 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/d620d58a-5f7f-4d8e-9f41-a3f643530002?from=github-engineering) |
 | **WSP** | Geotechnical Engineering, Intern | Vancouver, BC | — | Nov 30 | [Apply ↗](https://coawp.com/go/ff8721d1-2977-4068-8087-95aaad8c8d50?from=github-engineering) |
+| **PepsiCo** | Production, Intern | Delta, BC | 6 months | Nov 30 | [Apply ↗](https://coawp.com/go/e3d1299f-f047-4727-bfe6-22aa7c86afd1?from=github-engineering) |
 | **Bombardier** | Engineering – Aircraft Integrator Global 7500/​8000, Intern | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/b8899efc-726d-415b-9c11-f3ca78f0a851?from=github-engineering) |
 | ↳ | Engineering – Aircraft Integrator Global 7500/​8000, Intern | Saint-Laurent, QC | Winter 2027<br><sub>8 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/31a384f4-473f-4b9d-9c5a-30abe6534d33?from=github-engineering) |
+| **Colas Canada** | Civil Engineering, Intern | Quebec | — | Nov 29 | [Apply ↗](https://coawp.com/go/4bb84f57-21f8-455c-85b1-add4704381a5?from=github-engineering) |
+| ↳ | Civil Engineering, Intern | Lévis, QC | — | Nov 29 | [Apply ↗](https://coawp.com/go/f8d1b4e5-1c68-4320-a540-192a3cee37ff?from=github-engineering) |
 | **Marvell** | Model Correlation & SI, Co-op | Ottawa, ON | — | Nov 29 | [Apply ↗](https://coawp.com/go/a3157237-89be-4317-9807-63cfed6cfc7e?from=github-engineering) |
+| **Parsons** | Transportation Planning & Traffic Engineering, Co-op | Toronto, ON<br>Oakville, ON<br><sub>+1 more</sub> | — | Nov 29 | [Apply ↗](https://coawp.com/go/5e9082a2-be26-4f0f-afd3-ab52f5899263?from=github-engineering) |
+| ↳ | Transportation Planning & Traffic Engineering, Intern | Toronto, ON<br>Oakville, ON<br><sub>+1 more</sub> | — | Nov 29 | [Apply ↗](https://coawp.com/go/3a9ec9c7-0fbf-48a0-b80c-db1626421228?from=github-engineering) |
 | **Colas Canada** | Civil Engineering, Intern | Rouyn-Noranda, QC | — | Nov 28 | [Apply ↗](https://coawp.com/go/db853e85-9dbf-47e4-84a9-e3cc53e99305?from=github-engineering) |
 | **PCL Construction** | Engineering, Intern | Edmonton, AB | Winter 2027 | Nov 28 | [Apply ↗](https://coawp.com/go/5b3e193e-6a37-4e82-a52d-ac0e7dda86ca?from=github-engineering) |
 | ↳ | Engineering, Intern | Calgary, AB | Winter 2027 | Nov 28 | [Apply ↗](https://coawp.com/go/936c6374-e275-4b05-8b6d-08f3bfc8617e?from=github-engineering) |
@@ -39,6 +46,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **City of Ottawa** | Engineering Assistant, Co-op | Ottawa, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/c2cc1ba7-1593-49d5-99ac-b64a53dd8ebc?from=github-engineering) |
 | ↳ | Engineering Assistant, Co-op | Ottawa, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/ae3ffde4-ba84-4b01-8769-3d3d65ddf3c0?from=github-engineering) |
 | **CN** | Mechanical Car – Wagons, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/033f002b-6ec9-43eb-9264-9ffd902f2cdc?from=github-engineering) |
+| **Gibson Energy** | Operations, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/307ea18a-19ab-4e39-80e4-3fdc59e1de89?from=github-engineering) |
 | **Groupe Meloche** | Machining, Intern | Canada | — | Nov 26 | [Apply ↗](https://coawp.com/go/f655e77f-60de-44cd-83b9-67a3972b65f2?from=github-engineering) |
 | ↳ | Methods, Intern | Canada | — | Nov 26 | [Apply ↗](https://coawp.com/go/9a3871fb-660e-4a70-948d-6dd9cbb68e49?from=github-engineering) |
 | **Hatch** | Civil Engineering, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/91ebb8c0-b6bd-4051-8d26-5e8d633b81b5?from=github-engineering) |
@@ -165,8 +173,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Senior Electrical Engineer – Buildings, Intern | Mississauga, ON<br><sub>Hybrid</sub> | — | Nov 12 | [Apply ↗](https://coawp.com/go/a70bd7ef-0648-4804-aa79-39b1db98efbb?from=github-engineering) |
 | **Kiewit** | Project Technician – McNally, Intern | St. John's, NL | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/3562f3e0-8813-4a52-9ea7-5f2d567afbee?from=github-engineering) |
 | ↳ | Project Technician, Intern | Dartmouth, NS | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/9b8bbfc5-9dcf-4c36-9016-730c0f5103fb?from=github-engineering) |
-| **Analog Devices** | Analog Design Engineering, Intern | Ottawa, ON | — | Nov 11 | [Apply ↗](https://coawp.com/go/ba92c25d-544c-4274-81b9-a58d3967eaa9?from=github-engineering) |
-| ↳ | Product Engineering (Prod Dev), Intern | Ottawa, ON | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/41c9fa4e-96c0-4860-8b5c-f29710d318af?from=github-engineering) |
+| **Analog Devices** | Product Engineering (Prod Dev), Intern | Ottawa, ON | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/41c9fa4e-96c0-4860-8b5c-f29710d318af?from=github-engineering) |
 | **Capital Power** | Asset Engineering, Co-op | Edmonton, AB | — | Nov 11 | [Apply ↗](https://coawp.com/go/7a024789-0d6c-4289-a024-3c950f9e8d60?from=github-engineering) |
 | **Nutrien** | Electrical Engineer – Mill Maintenance, Intern | Saskatchewan | — | Nov 11 | [Apply ↗](https://coawp.com/go/5d488fc0-de66-4058-a1b4-a4e2752ce2fc?from=github-engineering) |
 | **Amrize (Lafarge Canada)** | Quality Control, Co-op | Winnipeg, MB | 4 or 8 months | Nov 11 | [Apply ↗](https://coawp.com/go/dcfbed46-0592-428f-93cd-0cb25cfe8572?from=github-engineering) |
@@ -246,7 +253,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Mechanical Engineer Technologist, Co-op | Selkirk, MB | — | Nov 3 | [Apply ↗](https://coawp.com/go/7c0f65a6-4de7-4a3d-92f1-e2b683f9c5d2?from=github-engineering) |
 | ↳ | Mechanical Engineer, Co-op | Selkirk, MB | — | Nov 3 | [Apply ↗](https://coawp.com/go/c571b5d2-3721-4c01-a6de-9727bd21ddfd?from=github-engineering) |
 | ↳ | Mechanical Engineer, Co-op | Selkirk, MB | 8 months | Nov 3 | [Apply ↗](https://coawp.com/go/6b4d38cc-c743-4de7-b818-17544bbd177f?from=github-engineering) |
-| **Qualcomm** | Display IP FPGA Emulation, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/ff5be973-961f-44a0-99f3-ed23c95c3c3f?from=github-engineering) |
 | **Semtech** | Quality Engineering, Co-op | Burlington, ON | 16 months | Nov 3 | [Apply ↗](https://coawp.com/go/b3badc32-0a9c-4f90-98b5-d0e35de6c7a1?from=github-engineering) |
 | **Terracon Geotechnique** | Field Technologist, Intern | British Columbia | Summer 2027<br><sub>4 or 8 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/8af276c1-ba76-4857-a49b-93826803482d?from=github-engineering) |
 | **Arlo Technologies** | Hardware Engineer, Co-op | Richmond, BC | 8 months | Nov 2 | [Apply ↗](https://coawp.com/go/c7873bfb-46b8-43a2-9002-2abb53dc5f7d?from=github-engineering) |
@@ -282,7 +288,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **ADF Group** | Welding & Fitting, Intern | Terrebonne, QC | — | Oct 29 | [Apply ↗](https://coawp.com/go/b80e587b-6396-4b74-b939-19af8be77a96?from=github-engineering) |
 | **ERCO Worldwide** | Process Engineering, Co-op | Mississauga, ON | Summer 2027<br><sub>4 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/53bb2178-32a4-42eb-8e02-95fb6c901d20?from=github-engineering) |
 | **AtkinsRéalis** | Construction and Estimation, Intern<br><sub>Requires French</sub> | Canada | Winter 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/6ee6d199-9d2c-4cc3-bb6a-46c21220bfd1?from=github-engineering) |
-| **Gibson Energy** | Operations, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/307ea18a-19ab-4e39-80e4-3fdc59e1de89?from=github-engineering) |
 | **Nutrien** | Mill Maintenance Engineering, Co-op | Lanigan, SK | Summer 2027<br><sub>4 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/d51ee666-d6aa-41c1-9281-12ac8ac86dd8?from=github-engineering) |
 | **Morton Salt** | Engineering, Co-op | Windsor, ON | Winter 2027<br><sub>4 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/ae3544ec-791a-42ec-ae8d-732e50451fef?from=github-engineering) |
 | **MDA Space** | Engineering – Radiofrequency, Intern | Sainte-Anne-de-Bellevue, QC | Winter 2027<br><sub>4 or 8 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/41163fc4-daaf-4ea8-a921-1b567ad603b2?from=github-engineering) |
@@ -382,8 +387,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Engineering, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/e76d8316-c2eb-41a2-bdb7-05709810e71a?from=github-engineering) |
 | ↳ | Field Operations, Intern | Grande Prairie, AB | Summer 2027<br><sub>4 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/2049ad82-d929-49b2-8e02-3e43a7142b8d?from=github-engineering) |
 | **Tolko Industries** | Engineering/​Wood Science, Intern | Slave Lake, AB | Winter 2027<br><sub>8 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/be4d029d-e4b6-453a-bdd1-3643d5abeb86?from=github-engineering) |
-| **Fleetway** | Corporate Quality, Co-op | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/d4b8ca5b-0aa3-46c3-8d84-045fd88329d2?from=github-engineering) |
-| **J.D. Irving** | Corporate Quality, Co-op | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/4523fa55-23af-43bb-9e3c-4b5b85c9911e?from=github-engineering) |
 | **ARC Resources** | Asset Integrity Engineering, Intern | Grande Prairie, AB | Summer 2027<br><sub>4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/eb677169-67ad-4634-9a4d-6ee0bbc05307?from=github-engineering) |
 | **Bombardier** | Cabin Electrical Systems Integration, Intern<br><sub>Requires French</sub> | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/04a12ae4-f5cb-4405-979b-297255b7de43?from=github-engineering) |
 | ↳ | Cabin Electrical Systems Integration, Intern | Dorval, QC | Winter 2027<br><sub>8 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/f122acfa-fc8c-4f92-b1dc-22e1761d539e?from=github-engineering) |
