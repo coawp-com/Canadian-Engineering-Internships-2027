@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**532 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**536 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>532 open roles</sub>
+<sub>536 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -30,6 +30,10 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Bruce Power** | Engineering Development, Intern | Canada | Summer 2027<br><sub>4 or 8 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5ce97d01-59d0-42e5-8898-f92e7b01714d?from=github-engineering) |
 | **Gerdau** | Engineering – Melt Shop, Intern | Whitby, ON | 16 months | Nov 30 | [Apply ↗](https://coawp.com/go/c58abf85-0ebe-4e43-8c96-ec03ff1450c2?from=github-engineering) |
 | **Michelin** | Summer Student, Intern | Canada | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/95ef5f78-a8ce-4fab-a1e1-a3e348e81ed4?from=github-engineering) |
+| **Norfolk County** | Fleet and Facilities, Intern | Simcoe, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/c4605e47-8dd9-430e-9e71-8dcaa8401e38?from=github-engineering) |
+| ↳ | GIS /​ Engineering Drainage, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/6e61c486-8212-4290-bbee-d02b6164332f?from=github-engineering) |
+| ↳ | Preventative Maintenance – Environmental Services, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/a15e977a-199d-451e-b9b6-016be873cd21?from=github-engineering) |
+| ↳ | Stormwater Drainage & Waste – Environmental Services, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/2fb8534e-195f-462d-97d7-c79b6db820b8?from=github-engineering) |
 | **Plains Midstream Canada** | Mechanical Engineering, Intern | Sherwood Park, AB | Winter 2027<br><sub>8 or 12 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/8f132558-496d-4c09-aab7-fe127515e741?from=github-engineering) |
 | **TC Energy** | Compression, Intern | Grande Prairie, AB | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/359338e1-8caa-4e47-b45d-0f73e6917760?from=github-engineering) |
 | **Honeywell Aerospace** | Bachelors Electrical Engineer, Intern | Mississauga, ON<br><sub>Hybrid</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/173b53e4-e3a0-4e1e-ba43-33f8efa8ea3c?from=github-engineering) |
