@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**541 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**542 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field. If this helps, star that one so other students can find it.
 
@@ -13,12 +13,13 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>541 open roles</sub>
+<sub>542 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **WSP** | Electrical/​Robotics/​Mechanical/​Computer Engineering, Intern<br><sub>Requires French</sub> | Sherbrooke, QC | — | Dec 2 | [Apply ↗](https://coawp.com/go/353af4a7-8ab8-470a-b10f-cb335d3b6382?from=github-engineering) |
 | **Veolia** | Project Engineering, Co-op | Oakville, ON | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/19cbeb68-aef2-4d2a-83c3-3fc09a101705?from=github-engineering) |
+| **Stantec** | Materials Testing, Co-op | Winnipeg, MB | Summer 2027<br><sub>6 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/b0c59597-2ea8-400a-aecf-dc1bdbf33bcb?from=github-engineering) |
 | **J.D. Irving** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/420c8461-a2db-4f3f-a902-8a721e7fd578?from=github-engineering) |
 | **WSP** | Electrical Engineering, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/2b8c5d0f-a14d-4073-92d8-98a0ca7c3883?from=github-engineering) |
 | ↳ | Mechanical Engineering, Intern | Mississauga, ON<br>Greater Sudbury, ON<br><sub>+1 more</sub> | Summer 2027<br><sub>8 or 16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/430372c7-5ccb-491b-80b5-fc1a8f682e69?from=github-engineering) |
