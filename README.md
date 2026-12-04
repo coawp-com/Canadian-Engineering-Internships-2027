@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**463 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**462 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>463 open roles</sub>
+<sub>462 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -54,7 +54,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **City of St. Thomas** | Roads & Transportation, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/986f0c75-1ea9-42b3-9071-e73db7e30d74?from=github-engineering) |
 | ↳ | Wastewater, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/59787697-bd27-49ff-bd1f-a8d90a15600c?from=github-engineering) |
 | **Boeing** | Engineering, Intern | Ottawa, ON<br>Petawawa, ON<br><sub>+3 more</sub> | Summer 2027<br><sub>8 or 16 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/54f81174-9e38-477a-8cd2-c82b74dfe5dc?from=github-engineering) |
-| **Bruce Power** | Engineering Development, Intern | Canada | Summer 2027<br><sub>4 or 8 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5ce97d01-59d0-42e5-8898-f92e7b01714d?from=github-engineering) |
 | **Gerdau** | Engineering – Melt Shop, Intern | Whitby, ON | 16 months | Nov 30 | [Apply ↗](https://coawp.com/go/c58abf85-0ebe-4e43-8c96-ec03ff1450c2?from=github-engineering) |
 | **Norfolk County** | Development Engineering, Intern | Simcoe, ON | Summer 2027<br><sub>4 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/b89cd956-b0d6-4614-a52f-32b8f89094e4?from=github-engineering) |
 | ↳ | Fleet and Facilities, Intern | Simcoe, ON | 4 months | Nov 30 | [Apply ↗](https://coawp.com/go/c4605e47-8dd9-430e-9e71-8dcaa8401e38?from=github-engineering) |
