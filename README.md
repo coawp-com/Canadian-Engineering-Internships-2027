@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**524 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**523 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>524 open roles</sub>
+<sub>523 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -421,8 +421,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Mechanical Engineering, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/02066d07-8722-4703-9291-556a03295f8b?from=github-engineering) |
 | ↳ | Mine/​Geological/​Environmental Engineering Opportunities, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/a514cf00-5c94-43a1-b6eb-181d88fd0d5e?from=github-engineering) |
 | ↳ | Process/​Chemical Engineering, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/a753ad9f-0b07-4ba3-a9a2-dd734a8eefe9?from=github-engineering) |
-| **WhiteWater West** | Civil-Structural Engineering, Intern | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/100389d3-afd0-401f-ade9-864dac721f58?from=github-engineering) |
-| ↳ | Mechanical Engineering, Intern | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/678bb6ac-d5d6-4d84-b28c-0f0d51f92e02?from=github-engineering) |
+| **WhiteWater West** | Mechanical Engineering, Intern | Richmond, BC | Winter 2027<br><sub>4 months</sub> | Oct 5 | [Apply ↗](https://coawp.com/go/678bb6ac-d5d6-4d84-b28c-0f0d51f92e02?from=github-engineering) |
 | **Moment Energy** | Electrical Engineering, Co-op | Surrey, BC | Winter 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/574063f4-7b48-485f-94c5-c628fef6fe60?from=github-engineering) |
 | **Bird Construction** | Estimator, Student | Edmonton, AB | Winter 2027<br><sub>4 or 8 months</sub> | Oct 4 | [Apply ↗](https://coawp.com/go/f9af4fb1-ffda-4922-9544-35afb33ff265?from=github-engineering) |
 | **Hitachi** | Electrical Component Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Oct 4 | [Apply ↗](https://coawp.com/go/71e60976-2585-47bb-a2de-a3ab43ac70d3?from=github-engineering) |
