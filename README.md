@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**450 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**449 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>450 open roles</sub>
+<sub>449 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -45,7 +45,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Veolia** | Project Engineering, Co-op | Oakville, ON | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/19cbeb68-aef2-4d2a-83c3-3fc09a101705?from=github-engineering) |
 | **Stantec** | Materials Testing, Co-op | Winnipeg, MB | Summer 2027<br><sub>6 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/b0c59597-2ea8-400a-aecf-dc1bdbf33bcb?from=github-engineering) |
 | **J.D. Irving** | Production Worker, Student | New Brunswick | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/420c8461-a2db-4f3f-a902-8a721e7fd578?from=github-engineering) |
-| **WSP** | Electrical Engineering, Co-op | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/2b8c5d0f-a14d-4073-92d8-98a0ca7c3883?from=github-engineering) |
 | **GE Aerospace** | Electronics Technician, Intern | Bromont, QC | — | Dec 1 | [Apply ↗](https://coawp.com/go/76f1a0b8-49a6-4433-ae9e-a10c45e8d36a?from=github-engineering) |
 | **Maple Reinders** | Assistant Field Coordinator – Civil Construction, Co-op | Mississauga, ON | 8 or 12 months | Dec 1 | [Apply ↗](https://coawp.com/go/a7f0f125-812d-4d04-908f-7a1c81d0ef7c?from=github-engineering) |
 | **RTX (Pratt & Whitney, Collins)** | Structural Systems, Intern | Mississauga, ON | Fall 2027<br><sub>12 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/2b167221-bb43-4615-aa06-5385f322e22d?from=github-engineering) |
