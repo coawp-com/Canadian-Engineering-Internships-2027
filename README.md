@@ -7,7 +7,7 @@
 If this list helps, star it so you can find it again and other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
 > [!TIP]
-> Find yours faster on **[coawp.com](https://coawp.com/?near=6167865&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=engineering)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning.
+> Find yours faster on **[coawp.com](https://coawp.com/?near=6167865&radius=country&field=engineering&utm_source=github&utm_medium=readme&utm_campaign=engineering)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning. Or **[add coawp to Claude](https://coawp.com/claude?from=github-engineering)** and it can check for new roles that fit you every morning.
 
 Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Internships-2027), [business](https://github.com/coawp-com/Canadian-Business-Internships-2027), [finance](https://github.com/coawp-com/Canadian-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/Canadian-Science-Health-Internships-2027), or [engineering in the US](https://github.com/coawp-com/US-Engineering-Internships-2027).
 
