@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**369 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**370 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Saint-Laurent and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,10 +15,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>369 open roles</sub>
+<sub>370 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Canadian Natural Resources** | Electrical Engineering, Intern | Calgary, AB<br>Fort McMurray, AB | Summer 2027<br><sub>8 or 12 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/2bad8d4a-a1ce-442f-80eb-f65a934c0f3e?from=github-engineering) |
 | **Schaeffler** | Quality Assurance (Aerospace), Co-op | Stratford, ON | Summer 2027<br><sub>16 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/6cdb980c-06b8-499e-9ed0-91249ddbae53?from=github-engineering) |
 | **Kepler Communications** | Systems Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>8, 12 or 16 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/7ef8174c-6999-47ec-bb24-a4bd61d084ee?from=github-engineering) |
 | **WSP** | Contaminated Site Characterization and Remediation, Intern | Montréal, QC | — | Dec 8 | [Apply ↗](https://coawp.com/go/ba020f7f-333f-402f-b998-8ccbd8b0249b?from=github-engineering) |
