@@ -19,6 +19,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Pure Flavor** | Packaging Engineer, Intern | Leamington, ON | 6 months | Dec 11 | [Apply ↗](https://coawp.com/go/5bb27542-56e3-4247-9674-9b42e0b13326?from=github-engineering) |
+| **Nutrien** | Mine/​Geological/​Environmental Engineering Opportunities, Co-op | Saskatoon, SK | Spring 2027<br><sub>16 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/a514cf00-5c94-43a1-b6eb-181d88fd0d5e?from=github-engineering) |
 | **Schaeffler** | Production Systems – Automotive, Co-op | Stratford, ON | Summer 2027<br><sub>16 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/4d39c4d0-d0cc-4b1b-bf52-33f3ee45460f?from=github-engineering) |
 | ↳ | Production Technology – Automotive, Co-op | Stratford, ON | Summer 2027<br><sub>16 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/132865e9-0822-4b6c-8ae4-227d3ae97b0c?from=github-engineering) |
 | ↳ | Quality Assurance – Automotive, Co-op | Stratford, ON | Summer 2027<br><sub>16 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/33e89426-bd78-4855-bd0c-8a1740455c5e?from=github-engineering) |
@@ -366,7 +368,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Electrical Engineering – Bitumen Production Reliability, Intern | Fort McMurray, AB | Winter, Summer 2027<br><sub>8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/8bb0525a-fff5-469b-aa81-fce8e3e79cb0?from=github-engineering) |
 | ↳ | Electrical Engineering – Projects, Intern | Calgary, AB<br>Fort McMurray, AB | 4 or 8 months | Aug 17 | [Apply ↗](https://coawp.com/go/1946154f-453c-4b47-b084-2abdb13d7162?from=github-engineering) |
 | ↳ | Engineering – Oil Sands Plant, Intern | Fort McMurray, AB | Winter, Fall 2027<br><sub>8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/b685f577-e201-4ff5-b8e7-ff99ab1a8749?from=github-engineering) |
-| ↳ | Exploitation Engineering – Conventional/​Thermal, Intern | Calgary, AB | Winter, Summer, Fall 2027<br><sub>4, 8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/de4722d1-fe21-4b84-9ee8-f656fea71d2a?from=github-engineering) |
 | ↳ | Facilities Projects Engineering, Intern | Calgary, AB<br>Red Deer, AB<br><sub>+1 more</sub> | Winter, Summer, Fall 2027<br><sub>4, 8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/d5a2d10a-3fe7-4ce9-8417-960f4962862b?from=github-engineering) |
 | ↳ | Geotechnical Instrumentation Monitoring, Intern | Fort McMurray, AB | Summer 2027<br><sub>12 or 16 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/fa9fe47d-4547-4d5e-92c5-ea30dad0dc77?from=github-engineering) |
 | ↳ | Lab Technician – Geotechnical, Intern | Fort McMurray, AB | Summer 2027<br><sub>4, 8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/b11a4e1d-8da0-4c95-822d-b2aa3c954a32?from=github-engineering) |
@@ -376,7 +377,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Piping Engineering – Projects, Intern | Calgary, AB | 4 or 12 months | Aug 17 | [Apply ↗](https://coawp.com/go/0745053b-cb18-42cb-a403-62c99a03767c?from=github-engineering) |
 | ↳ | Process Engineering – Bitumen Production & Upgrading, Intern | Fort McMurray, AB | Winter, Summer, Fall 2027<br><sub>8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/30e3e53b-dd2a-4ec1-8e59-7cea56e8dbc3?from=github-engineering) |
 | ↳ | Process Engineering – Conventional, Intern | Calgary, AB | Summer 2027<br><sub>8 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/2b4ce030-428e-4c7e-88de-bc90ff9dcda0?from=github-engineering) |
-| ↳ | Production Engineering – Conventional/​Thermal, Intern | Calgary, AB | Winter, Summer, Fall 2027<br><sub>4, 8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/4457c8c7-3d0d-489b-b21f-ad3cbf2307ae?from=github-engineering) |
 | ↳ | Project Engineering, Intern | Calgary, AB | 4 or 12 months | Aug 17 | [Apply ↗](https://coawp.com/go/2a94f063-f5d5-43ed-8c2a-56c567543d28?from=github-engineering) |
 | **Spaceium** | Mechanical, Intern | Ottawa, ON | — | Aug 13 | [Apply ↗](https://coawp.com/go/8d130f5f-6736-4e66-a961-06e87c32467b?from=github-engineering) |
 | ↳ | Electrical, Intern | Ottawa, ON | — | Aug 13 | [Apply ↗](https://coawp.com/go/5a401562-76ba-4823-8be2-8b856a3c218a?from=github-engineering) |
