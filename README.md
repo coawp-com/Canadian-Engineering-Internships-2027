@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**364 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**361 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Montréal, Toronto, Fort McMurray and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>364 open roles</sub>
+<sub>361 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -91,7 +91,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Mechanical Engineer Technologist, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/7c0f65a6-4de7-4a3d-92f1-e2b683f9c5d2?from=github-engineering) |
 | ↳ | Mechanical Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/c571b5d2-3721-4c01-a6de-9727bd21ddfd?from=github-engineering) |
 | ↳ | Mechanical Engineer, Co-op | Selkirk, MB | 8 months | Dec 2 | [Apply ↗](https://coawp.com/go/6b4d38cc-c743-4de7-b818-17544bbd177f?from=github-engineering) |
-| **Kinectrics** | Mechanical/​Metallurgical Engineering, Co-op | Toronto, ON | Summer 2027<br><sub>12, 16 or 18 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/de577b8c-bd59-42dd-82a7-6da9a00df5cc?from=github-engineering) |
 | **Nutrien** | Hoist & Shaft, Co-op | Saskatchewan | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/8558d019-591e-4f1c-b110-a05d79e19ff1?from=github-engineering) |
 | **WSP** | Electrical/​Robotics/​Mechanical/​Computer Engineering, Intern<br><sub>Requires French</sub> | Sherbrooke, QC | — | Dec 2 | [Apply ↗](https://coawp.com/go/353af4a7-8ab8-470a-b10f-cb335d3b6382?from=github-engineering) |
 | **Veolia** | Project Engineering, Co-op | Oakville, ON | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/19cbeb68-aef2-4d2a-83c3-3fc09a101705?from=github-engineering) |
@@ -130,8 +129,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Fleetway** | Mechanical Engineering, Intern | Saint John, NB | Summer 2027 | Nov 27 | [Apply ↗](https://coawp.com/go/a2ce105d-f801-4c37-87b6-da309f4a54ac?from=github-engineering) |
 | **J.D. Irving** | Mechanical Engineering, Intern | Saint John, NB | Summer 2027 | Nov 27 | [Apply ↗](https://coawp.com/go/d709658f-2320-4305-a88c-376ac11d82ce?from=github-engineering) |
 | **Canam** | Coordination and Drafting Support, Intern | Saint-Georges, QC | — | Nov 27 | [Apply ↗](https://coawp.com/go/44b70dff-95bf-4ef0-bda2-2877d46a67a6?from=github-engineering) |
-| **City of Ottawa** | Engineering Assistant, Co-op | Ottawa, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/c2cc1ba7-1593-49d5-99ac-b64a53dd8ebc?from=github-engineering) |
-| ↳ | Engineering Assistant, Co-op | Ottawa, ON | — | Nov 26 | [Apply ↗](https://coawp.com/go/ae3ffde4-ba84-4b01-8769-3d3d65ddf3c0?from=github-engineering) |
 | **CN** | Mechanical Car – Wagons, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/033f002b-6ec9-43eb-9264-9ffd902f2cdc?from=github-engineering) |
 | **Gibson Energy** | Operations, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/307ea18a-19ab-4e39-80e4-3fdc59e1de89?from=github-engineering) |
 | **Groupe Meloche** | Methods, Intern | Canada | — | Nov 26 | [Apply ↗](https://coawp.com/go/9a3871fb-660e-4a70-948d-6dd9cbb68e49?from=github-engineering) |
