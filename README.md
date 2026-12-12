@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**378 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**377 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Montréal, Toronto, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>378 open roles</sub>
+<sub>377 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -57,7 +57,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Stantec** | Substation Engineering – Energy, Co-op | Burnaby, BC | Winter 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/f3eee170-31d4-45ac-9c61-b3f402deca4b?from=github-engineering) |
 | **Worley** | Engineering, Intern | Vancouver, BC | Winter, Summer 2027<br><sub>8 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/65679c03-0356-4bda-b659-e50f4e51ea66?from=github-engineering) |
 | **WSP** | Civil Engineering, Intern | Edmonton, AB<br>Edson, AB | Summer 2027<br><sub>4 or 8 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/3c40597d-57a6-4e99-9a63-7a16ff3010f5?from=github-engineering) |
-| **Geosyntec Consultants** | Engineering, Co-op | Guelph, ON | Winter, Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/8eb3d0c0-aad7-4f3d-aee7-bbd694b93945?from=github-engineering) |
 | **Town of Orangeville** | Public Works Technical, Intern | Orangeville, ON | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/65bf33bd-af06-4fae-9915-e242716ca259?from=github-engineering) |
 | ↳ | Technical Analyst, Intern | Orangeville, ON | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/a7b5eec1-ac1a-4956-aad3-17c1d56fc9ec?from=github-engineering) |
 | ↳ | Water Works Student | Orangeville, ON | 4 months | Dec 8 | [Apply ↗](https://coawp.com/go/8612db0c-0530-4785-aa9c-5fe8e2731a0b?from=github-engineering) |
