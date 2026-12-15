@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**417 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**419 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,10 +15,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>417 open roles</sub>
+<sub>419 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Thunder Bay** | Junior Technician, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/82160ec4-6186-4872-ad97-bd926809b91f?from=github-engineering) |
+| ↳ | Process Engineer – Water Treatment, Student | Thunder Bay, ON | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ebd19623-1903-4c5c-b78a-b0d2ee8bb826?from=github-engineering) |
 | **CIMA+** | Electrical Utility Distribution, Intern | Kelowna, BC | — | Dec 14 | [Apply ↗](https://coawp.com/go/88539052-b820-47c9-8edb-c2f04f59b393?from=github-engineering) |
 | **Stantec** | Geotechnical Summer Student | Thunder Bay, ON | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/bd51bee7-283d-4487-a93f-c69968c8c187?from=github-engineering) |
 | **Terracon Geotechnique** | Civil /​ Geotechnical Technologist, Intern | Fort McMurray, AB | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/68427a4e-0ba3-46da-92c2-639a5d1e7f61?from=github-engineering) |
