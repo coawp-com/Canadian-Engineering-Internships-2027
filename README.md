@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**420 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**419 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>420 open roles</sub>
+<sub>419 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -144,7 +144,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **WSP** | Electrical Engineering, Intern<br><sub>Requires French</sub> | Québec, QC | — | Dec 1 | [Apply ↗](https://coawp.com/go/49574116-576d-4d7f-8567-7b4ca40c3b0f?from=github-engineering) |
 | **Fortive** | Facility Assessment, Intern | Canada<br><sub>Remote</sub> | — | Dec 1 | [Apply ↗](https://coawp.com/go/e26c7895-60ea-47b3-afa4-741c5cdb2e73?from=github-engineering) |
 | **EXP** | Land Development Engineering, Co-op | Calgary, AB<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/518d49cd-3284-4d61-a6b7-8481b1ae8a14?from=github-engineering) |
-| **Region of Peel** | Construction Inspection, Co-op | Brampton, ON | Summer 2027<br><sub>8 or 16 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/bae70b27-f5f9-4cd8-bc1e-318cc647d606?from=github-engineering) |
 | **City of St. Thomas** | Wastewater, Intern | St. Thomas, ON | Summer 2027<br><sub>4 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/59787697-bd27-49ff-bd1f-a8d90a15600c?from=github-engineering) |
 | **Bruce Power** | Engineering Development, Intern | Canada | Summer 2027<br><sub>4 or 8 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5ce97d01-59d0-42e5-8898-f92e7b01714d?from=github-engineering) |
 | **Gerdau** | Engineering – Melt Shop, Intern | Whitby, ON | 16 months | Nov 30 | [Apply ↗](https://coawp.com/go/c58abf85-0ebe-4e43-8c96-ec03ff1450c2?from=github-engineering) |
