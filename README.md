@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**417 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**418 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>417 open roles</sub>
+<sub>418 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -115,6 +115,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Environmental Engineering, Co-op | Oshawa, ON | Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/1d8f1fc5-2858-4fd8-884a-2f9bfc8eb011?from=github-engineering) |
 | ↳ | Environmental Engineering, Co-op | Ontario | Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/5e189ea6-023e-45c5-8dc8-23a61887a7ec?from=github-engineering) |
 | **Hitachi** | Electro-Mechanical Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter, Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/60015b75-3eaa-4e10-997c-16253bc681f3?from=github-engineering) |
+| **Marmon Holdings** | Materials Engineering, Intern | Bolton, ON | 4 months | Dec 3 | [Apply ↗](https://coawp.com/go/97b880c6-8b7c-45a1-bb54-c3e37886de39?from=github-engineering) |
 | **Nutrien** | Mechanical Engineering, Intern | Saskatchewan | — | Dec 3 | [Apply ↗](https://coawp.com/go/c2f74185-282e-4fd0-b63b-e714cb6b9fbe?from=github-engineering) |
 | **Stantec** | Civil Engineering Technologies or Construction Management, Intern | Saskatoon, SK<br>Regina, SK | Summer 2027<br><sub>4 or 8 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/d7eae247-edbc-494b-805b-332e4bc620d8?from=github-engineering) |
 | **Give and Go Prepared Foods** | Automation, Intern | Brampton, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/603ba354-0b08-4ac1-9e1f-76438cefb3e9?from=github-engineering) |
