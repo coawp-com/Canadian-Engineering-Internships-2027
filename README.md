@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**441 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**442 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,10 +15,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>441 open roles</sub>
+<sub>442 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **WSP** | Civil Engineering, Intern | Winnipeg, MB | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/3665bc9d-2dfb-4ff7-bf6f-372ccdc01f48?from=github-engineering) |
 | **Aecon** | Engineering – Earthworks and Roadways, Co-op | Calgary, AB | — | Dec 17 | [Apply ↗](https://coawp.com/go/a24a8f04-cf0b-406e-859c-c3fced67e33a?from=github-engineering) |
 | **Kiewit** | Geotechnical Engineering, Intern | Burnaby, BC | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/7b4ccd91-f9a6-4288-831d-31d3f9a06321?from=github-engineering) |
 | ↳ | Geotechnical Engineering, Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/8ec5d158-7fa3-4ba1-9c39-cad3c6414e11?from=github-engineering) |
