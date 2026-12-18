@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**443 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**442 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>443 open roles</sub>
+<sub>442 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -151,7 +151,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Estimating, Intern<br><sub>Requires French</sub> | Montréal, QC | — | Dec 5 | [Apply ↗](https://coawp.com/go/f096083c-552f-4295-bb55-aa4deb089625?from=github-engineering) |
 | **ARC Resources** | Asset Integrity Engineering, Intern | Grande Prairie, AB | Summer 2027<br><sub>4 months</sub> | Dec 5 | [Apply ↗](https://coawp.com/go/eb677169-67ad-4634-9a4d-6ee0bbc05307?from=github-engineering) |
 | **PCL Construction** | Engineering, Intern | Greater Sudbury, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/4c4a3080-6662-4a75-b4df-45124455a2c0?from=github-engineering) |
-| ↳ | Virtual Construction, Intern | Oakville, ON | Winter 2027<br><sub>4 or 8 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/685c236f-76ce-4d04-9bbb-6391e78d9b59?from=github-engineering) |
 | **WSP** | Telecommunications, Intern | Laval, QC<br>Brossard, QC<br><sub>+2 more</sub> | — | Dec 4 | [Apply ↗](https://coawp.com/go/322a6904-5e1d-41f7-8d9f-e12cf369f412?from=github-engineering) |
 | **Howmet Aerospace** | Engineering, Intern | Laval, QC | — | Dec 4 | [Apply ↗](https://coawp.com/go/8ab6a161-0b6a-4b87-a982-e12b38170255?from=github-engineering) |
 | **AECOM** | Transportation Engineering, Intern | Winnipeg, MB<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 or 6 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/22821e3e-4f1a-48dc-8f45-d6bacc0f1a25?from=github-engineering) |
