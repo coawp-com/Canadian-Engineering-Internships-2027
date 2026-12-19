@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**448 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**450 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,10 +15,14 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>448 open roles</sub>
+<sub>450 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **BGIS** | Building Condition Assessor, Intern | Toronto, ON<br>Markham, ON | 18 months | Dec 18 | [Apply ↗](https://coawp.com/go/4d932e73-4195-493c-b0a2-3daff21c653c?from=github-engineering) |
+| **WSP** | Infrastructure Activities and Technologies, Intern | Sherbrooke, QC | — | Dec 18 | [Apply ↗](https://coawp.com/go/a380f93e-5164-4f3f-ad70-25c36d9800b6?from=github-engineering) |
+| ↳ | Process Engineering, Intern<br><sub>Requires French</sub> | Sherbrooke, QC | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/3fe5b436-6eed-4dba-ae9f-3d78367bff26?from=github-engineering) |
+| ↳ | Structural Engineering – Mining, Co-op | Thunder Bay, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/75f42e55-9032-451f-b6b7-664a3c982c1d?from=github-engineering) |
 | **Stantec** | Structural Engineering, Intern | Fredericton, NB<br>Dartmouth, NS<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/0240c9f7-a12f-49a3-be17-72fe634cb781?from=github-engineering) |
 | ↳ | Electrical Engineering, Intern | Markham, ON<br><sub>Hybrid</sub> | Winter 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/2b2a2a92-b653-47b9-8993-9500294a2daa?from=github-engineering) |
 | **WSP** | Civil Engineering, Intern | Winnipeg, MB | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/3665bc9d-2dfb-4ff7-bf6f-372ccdc01f48?from=github-engineering) |
@@ -227,9 +231,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CN** | Mechanical Car – Wagons, Intern | Winnipeg, MB | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/033f002b-6ec9-43eb-9264-9ffd902f2cdc?from=github-engineering) |
 | **Gibson Energy** | Operations, Intern | Alberta | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/307ea18a-19ab-4e39-80e4-3fdc59e1de89?from=github-engineering) |
 | **Groupe Meloche** | Methods, Intern | Canada | — | Nov 26 | [Apply ↗](https://coawp.com/go/9a3871fb-660e-4a70-948d-6dd9cbb68e49?from=github-engineering) |
-| **Hatch** | Civil Engineering, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/91ebb8c0-b6bd-4051-8d26-5e8d633b81b5?from=github-engineering) |
-| ↳ | Civil Engineering, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/c4d248c1-d9e3-41cb-9f7e-1c241a65ec6a?from=github-engineering) |
-| ↳ | Structures, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/e40f6698-65cf-46b3-8b3a-80ef4ab789a3?from=github-engineering) |
+| **Hatch** | Structures, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/e40f6698-65cf-46b3-8b3a-80ef4ab789a3?from=github-engineering) |
 | ↳ | Structures, Intern | Montréal, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/f56d5e47-24b2-4b51-9f49-84b8a2af2a97?from=github-engineering) |
 | **WSP** | Highways and Urban Roads, Co-op | Winnipeg, MB | Summer 2027<br><sub>6 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/ae9379b9-af7d-49f4-a5c9-dfcc7d8bb755?from=github-engineering) |
 | **Elk Valley Resources** | Process/​Chemical Engineering, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/8b4ac8d6-8f7b-46bd-b681-b8b86b313440?from=github-engineering) |
