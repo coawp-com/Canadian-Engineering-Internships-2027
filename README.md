@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**448 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**449 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Fort McMurray. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>448 open roles</sub>
+<sub>449 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -79,6 +79,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **AECOM** | Water Engineering, Intern | Calgary, AB<br><sub>Hybrid</sub> | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/871973c5-2e52-4603-aea8-a6eaa386c31f?from=github-engineering) |
 | **City of Fredericton** | Engineering Summer Student | Fredericton, NB | — | Dec 16 | [Apply ↗](https://coawp.com/go/269b87cd-e979-4493-97e2-07a904f992e4?from=github-engineering) |
 | **ERCO Worldwide** | Chemical Engineering, Co-op | North Vancouver, BC | 8 months | Dec 16 | [Apply ↗](https://coawp.com/go/87a02520-4773-47a8-929a-46f5505c9c55?from=github-engineering) |
+| **Global Infrastructure** | Civil Engineering Techology, Intern | Toronto, ON | — | Dec 15 | [Apply ↗](https://coawp.com/go/29708618-c40b-4f44-9e0c-5a8f1e66fc94?from=github-engineering) |
 | **Terrestrial Energy** | Instrumentation and Control Engineering, Intern | Oakville, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/2fb9c748-5d1c-486e-9ddd-9b2756ca58ab?from=github-engineering) |
 | ↳ | Systems Engineering, Intern | Oakville, ON<br><sub>Hybrid</sub> | 16 months | Dec 15 | [Apply ↗](https://coawp.com/go/8c2cd515-526b-4b0a-8b40-beffbae960f9?from=github-engineering) |
 | **Stantec** | Civil/​Structural – Transportation, Co-op | Calgary, AB | Winter 2027<br><sub>8 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/cef5ffde-e7c0-4203-9e2d-09baee02175c?from=github-engineering) |
