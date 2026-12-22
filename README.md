@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**466 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**468 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>466 open roles</sub>
+<sub>468 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -48,6 +48,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Stantec** | Structural Engineering, Intern | Fredericton, NB<br>Dartmouth, NS<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/0240c9f7-a12f-49a3-be17-72fe634cb781?from=github-engineering) |
 | **WSP** | Civil Engineering, Intern | Winnipeg, MB | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/3665bc9d-2dfb-4ff7-bf6f-372ccdc01f48?from=github-engineering) |
 | **Wolf Midstream** | Operations Engineering – NGL, Intern | Calgary, AB | Summer 2027<br><sub>8 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/ee35bce2-376f-40e9-9302-94ec316baa22?from=github-engineering) |
+| **Accenture** | Analyst – Industry X, Co-op | Mississauga, ON<br>Toronto, ON | Summer 2027<br><sub>8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/9208b135-6774-435d-a256-a7ed6f5457e7?from=github-engineering) |
 | **Aecon** | Engineering – Earthworks and Roadways, Co-op | Calgary, AB | — | Dec 17 | [Apply ↗](https://coawp.com/go/a24a8f04-cf0b-406e-859c-c3fced67e33a?from=github-engineering) |
 | **Bunge** | Operations Engineering, Co-op | Nipawin, SK | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/22bda933-24b6-4793-bed4-4e073c7e0dec?from=github-engineering) |
 | **City of Ottawa** | Engineering Assistant – Transit, Co-op | Ottawa, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/448b9d00-2bc3-40a4-b47e-b11e61e3d278?from=github-engineering) |
@@ -116,6 +117,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Mechanical/​Electrical/​Architectural College, Co-op | London, ON | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/6ecad3ef-a0eb-4cf0-91ce-85b611d010c6?from=github-engineering) |
 | **CSMC** | Engineering, Intern | Waterloo, ON | — | Dec 14 | [Apply ↗](https://coawp.com/go/ebc164f7-4d8d-4778-8c94-a3f89b2d8055?from=github-engineering) |
 | **Johnson Electric** | Maintenance, Co-op | Mississauga, ON | 12 months | Dec 14 | [Apply ↗](https://coawp.com/go/0c0abdb5-df9d-4f60-bd6d-7e7c83e9a50e?from=github-engineering) |
+| **RTX (Pratt & Whitney, Collins)** | A&T, Co-op | Ontario | 8 or 16 months | Dec 14 | [Apply ↗](https://coawp.com/go/86feca32-489f-4c86-a0eb-8d7a2afa3627?from=github-engineering) |
 | **CIMA+** | Electrical Utility Distribution, Intern | Kelowna, BC | — | Dec 14 | [Apply ↗](https://coawp.com/go/88539052-b820-47c9-8edb-c2f04f59b393?from=github-engineering) |
 | **Stantec** | Geotechnical Summer Student | Thunder Bay, ON | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/bd51bee7-283d-4487-a93f-c69968c8c187?from=github-engineering) |
 | **Terracon Geotechnique** | Civil /​ Geotechnical Technologist, Intern | Fort McMurray, AB | Summer 2027<br><sub>8 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/68427a4e-0ba3-46da-92c2-639a5d1e7f61?from=github-engineering) |
