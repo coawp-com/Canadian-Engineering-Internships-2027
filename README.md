@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-**473 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
+**474 open internships, co-ops and student jobs** in mechanical, electrical, civil, chemical, manufacturing and hardware engineering across Canada. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -15,7 +15,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>473 open roles</sub>
+<sub>474 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -164,6 +164,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CRB** | Process Engineer, Intern | Mississauga, ON | Fall 2027<br><sub>12 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/3eee90e4-19e3-4230-9a24-87f61041dc6a?from=github-engineering) |
 | **WSP** | Track and Civil, Intern | Markham, ON | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/8465b255-ff0a-462d-ae3f-95fcec227fd5?from=github-engineering) |
 | **Primary Engineering & Construction** | Electrical/​Telecom, Co-op | Manitoba<br>Thunder Bay, ON | Winter 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/9a77c850-3538-47e7-af4e-872d4f288f7e?from=github-engineering) |
+| **AtkinsRéalis** | Project Coordinator, Co-op | Canada | — | Dec 9 | [Apply ↗](https://coawp.com/go/68e9138a-fa1e-47da-895f-f7a55e163b20?from=github-engineering) |
 | **Colas Canada** | Laboratory – Civil Engineering, Intern | Quebec | — | Dec 9 | [Apply ↗](https://coawp.com/go/6a4e9193-63a5-476c-8adb-dd914a1cce9d?from=github-engineering) |
 | **Emil Anderson Group** | Civil Engineering, Intern | Chilliwack, BC | — | Dec 9 | [Apply ↗](https://coawp.com/go/e405b814-c3c1-42a4-b8a0-8197b77a8d88?from=github-engineering) |
 | **Kiewit** | Geotechnical Engineering, Intern | Laval, QC | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/b87ba0d2-d8b7-4d1b-938a-a7bab80b3afd?from=github-engineering) |
