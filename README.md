@@ -2,21 +2,21 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **531 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **532 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: Calgary, Toronto, Ottawa, Montréal and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
-<sub>The newest 5 of 81 added in the past 7 days</sub>
+<sub>The newest 5 of 82 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Aecon** | Jr. Project Coordinator, Co-op | Kincardine, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3371d495-2249-4254-9802-312ff8a0bec6?from=github-engineering) |
 | **Kepler Communications** | Mechanical Analysis, Intern | Toronto, ON | Summer 2027<br><sub>12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/ab7e5819-b726-4df2-b35f-c015958b0110?from=github-engineering) |
 | **Stantec** | Structure or Architecture, Intern<br><sub>Requires French</sub> | Val-d'Or, QC<br><sub>Hybrid</sub> | — | Dec 22 | [Apply ↗](https://coawp.com/go/b464d5ee-863d-4e27-b10e-62aa7df581d0?from=github-engineering) |
 | **Pharmascience** | Reliability Maintenance, Intern | Candiac, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/f4402ac4-6c73-4399-9ef7-622c22ab9c62?from=github-engineering) |
 | **Vidéotron** | Engineering – Radio Frequency, Intern<br><sub>Requires French</sub> | Montréal, QC | Summer 2027<br><sub>8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/a3d4ebb4-06a8-4163-89cc-5fdc6215708b?from=github-engineering) |
-| **WSP** | Laboratory & Field Technician, Intern | Burnaby, BC<br>Langley, BC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/ffdf5684-ec74-424b-887a-c8b351b972aa?from=github-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -27,10 +27,11 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>531 open roles</sub>
+<sub>532 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Aecon** | Jr. Project Coordinator, Co-op | Kincardine, ON | Summer 2027<br><sub>12 or 16 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/3371d495-2249-4254-9802-312ff8a0bec6?from=github-engineering) |
 | **Kepler Communications** | Mechanical Analysis, Intern | Toronto, ON | Summer 2027<br><sub>12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/ab7e5819-b726-4df2-b35f-c015958b0110?from=github-engineering) |
 | **Stantec** | Structure or Architecture, Intern<br><sub>Requires French</sub> | Val-d'Or, QC<br><sub>Hybrid</sub> | — | Dec 22 | [Apply ↗](https://coawp.com/go/b464d5ee-863d-4e27-b10e-62aa7df581d0?from=github-engineering) |
 | **Pharmascience** | Reliability Maintenance, Intern | Candiac, QC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/f4402ac4-6c73-4399-9ef7-622c22ab9c62?from=github-engineering) |
