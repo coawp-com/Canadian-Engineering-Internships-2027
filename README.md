@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **523 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **521 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: Calgary, Toronto, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>523 open roles</sub>
+<sub>521 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -361,8 +361,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Geekplus America** | System Engineer, Intern<br><sub>Requires Mandarin</sub> | Markham, ON | — | Nov 4 | [Apply ↗](https://coawp.com/go/0ad6f550-e0e1-4406-ab5f-e5564f6e2cd2?from=github-engineering) |
 | **Sandvik** | Electrical Engineering, Co-op | Winnipeg, MB | 8 months | Nov 4 | [Apply ↗](https://coawp.com/go/9a4981e4-3147-499c-8ad0-70c920e7ac2f?from=github-engineering) |
 | ↳ | Mechanical Engineering, Co-op | Winnipeg, MB | 8 months | Nov 4 | [Apply ↗](https://coawp.com/go/f84b972b-1e1c-4090-a87a-da7caf5ca353?from=github-engineering) |
-| **TTM Technologies** | Process Engineering – Dry Process, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/1585470e-c919-4953-9966-a8a34efc4571?from=github-engineering) |
-| ↳ | Process Engineering – Wet Process, Intern | Toronto, ON | Summer 2027<br><sub>4 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/e3b6e953-241c-46de-9b8f-f4eb146aeb7f?from=github-engineering) |
 | **Stantec** | Transportation Planning & Traffic Engineering, Intern | Vancouver, BC<br>Burnaby, BC<br><sub>Hybrid</sub> | Winter 2027<br><sub>4 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/1cb1edd6-fd9e-4b7f-891a-2ac6245034a3?from=github-engineering) |
 | **Honeywell Aerospace** | Mech Eng, Intern | Kanata, ON | — | Nov 4 | [Apply ↗](https://coawp.com/go/b2e2f5b4-6472-417a-997a-dfe65dce706b?from=github-engineering) |
 | ↳ | Bachelors Systems Eng, Intern | Mississauga, ON | — | Nov 4 | [Apply ↗](https://coawp.com/go/778cf781-8d10-45f5-9054-8ea27b2e72b9?from=github-engineering) |
