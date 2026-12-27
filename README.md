@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **562 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **563 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>562 open roles</sub>
+<sub>563 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -94,6 +94,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Engineering Public Works, Intern | Montréal-Est, QC | — | Dec 20 | [Apply ↗](https://coawp.com/go/2618dfd3-601e-4d20-b5ca-f96c3364def5?from=github-engineering) |
 | **Deloitte** | Analyst – Resource Evaluation & Advisory, Intern | Calgary, AB | Summer 2027<br><sub>4 or 16 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/a8a02331-64b4-4d4e-9118-3eccd7c82c94?from=github-engineering) |
 | ↳ | Analyst – Technical Mining Advisory, Intern | Calgary, AB | Summer 2027<br><sub>4 or 12 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/e174e0b4-dc4c-410f-9aa5-ab34e85b274d?from=github-engineering) |
+| **General Motors** | Environmental Engineering, Co-op | Oshawa, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/126a949f-7962-476d-bf28-3c662db0f7e4?from=github-engineering) |
 | **OPG** | Engineering, Co-op | Bowmanville, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/9e36d639-6442-4e23-8089-d0c19261c47b?from=github-engineering) |
 | ↳ | Skilled Trades – Chemical, Co-op | Pickering, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/904649f6-0ebf-427f-bb2a-bc5e89bf8047?from=github-engineering) |
 | ↳ | Skilled Trades – Drafting, Co-op | Bowmanville, ON | Summer 2027<br><sub>4 or 8 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/8afd2cb3-621f-4059-a71a-8d82d5ac2367?from=github-engineering) |
