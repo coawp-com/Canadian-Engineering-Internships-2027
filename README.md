@@ -8,7 +8,7 @@ Top cities: Toronto, Calgary, Montréal, Ottawa and Mississauga. Terms: Winter, 
 
 ## New this week
 
-<sub>The newest 5 of 44 added in the past 7 days</sub>
+<sub>The newest 5 of 46 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -36,6 +36,8 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Aecon** | Project Coordinator, Co-op | Hamilton, ON | Summer 2027<br><sub>8 or 12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/f2a5e346-f0b0-454f-97e3-be8e2293fede?from=github-engineering) |
 | **CN** | Capital Planning, Intern | Edmonton, AB | — | Dec 23 | [Apply ↗](https://coawp.com/go/bce9111b-54cb-4332-9f0e-6baa0eefdd59?from=github-engineering) |
 | ↳ | PW Officer – Track Agent, Intern | [Vancouver, BC](https://coawp.com/go/e0220c4f-ac0c-473e-84e9-f3039428b86a?from=github-engineering)<br>[Edmonton, AB](https://coawp.com/go/d8995226-51fd-4b19-bb95-8f80a98d5ab7?from=github-engineering) | — | Dec 23 | [Apply ↗](https://coawp.com/go/e0220c4f-ac0c-473e-84e9-f3039428b86a?from=github-engineering) |
+| **Gerdau** | Engineering Department, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/a8eac718-fbd5-41d0-bc3f-d0ced4414f09?from=github-engineering) |
+| ↳ | INTERN | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/bed35257-506c-4822-a875-9807b59c3f8d?from=github-engineering) |
 | **Hudbay Minerals** | Engineering, Co-op | Princeton, BC | Winter, Summer 2027<br><sub>8 or 12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/a7768043-0e01-4584-8704-965e4dfadbc8?from=github-engineering) |
 | **Nutrien** | Mine Planning, Co-op | Saskatchewan | — | Dec 23 | [Apply ↗](https://coawp.com/go/3f396ff3-63a3-4e52-9a89-bdfe0a310480?from=github-engineering) |
 | **Protocase /​ 45Drives** | Engineering, Co-op | Sydney, NS | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/bf62353f-f920-44a4-a9e4-43dbfad48825?from=github-engineering) |
@@ -344,8 +346,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **WSP** | Mechanical Engineering, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Sherbrooke, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/95d939b0-134b-4243-bc18-4b4153865a49?from=github-engineering) |
 | **CPKC** | Test Department, Co-op | Winnipeg, MB | — | Nov 25 | [Apply ↗](https://coawp.com/go/7d47a190-2032-4d4a-b869-66c54a3ede75?from=github-engineering) |
 | **Canadian Natural Resources** | Geotechnical Engineering, Intern | Calgary, AB<br>Fort McMurray, AB | Summer, Fall 2027<br><sub>12 months</sub> | Nov 25 | [Apply ↗](https://coawp.com/go/00ec211f-02c2-4843-8f39-d9797ab11433?from=github-engineering) |
-| **Gerdau** | Engineering Department, Intern | Whitby, ON | 16 months | Nov 24 | [Apply ↗](https://coawp.com/go/a8eac718-fbd5-41d0-bc3f-d0ced4414f09?from=github-engineering) |
-| ↳ | INTERN | Whitby, ON | 16 months | Nov 24 | [Apply ↗](https://coawp.com/go/bed35257-506c-4822-a875-9807b59c3f8d?from=github-engineering) |
 | **Nutrien** | Mine Engineering, Intern | Saskatchewan | — | Nov 24 | [Apply ↗](https://coawp.com/go/8739fd95-be7e-4cea-836e-475169009328?from=github-engineering) |
 | **Keolis Canada** | Railway Research and Engineering, Intern | Montréal, QC | 4 or 12 months | Nov 24 | [Apply ↗](https://coawp.com/go/54c1330c-e196-45b8-863f-b5b31fb0051d?from=github-engineering) |
 | **Hatch** | Dam and Hydroelectric Engineering, Intern | St. John's, NL | Winter 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/bb25ac3a-d4eb-4035-87cc-cab9aa2cead8?from=github-engineering) |
