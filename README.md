@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **549 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **553 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>549 open roles</sub>
+<sub>553 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -274,8 +274,12 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **General Motors** | Environmental Engineering – Non-Manufacturing Operations, Co-op | Oshawa, ON | Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/0ef90fcf-e097-46d9-8ec6-851e6941a070?from=github-engineering) |
 | ↳ | Environmental Engineering, Co-op | Oshawa, ON | Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/1d8f1fc5-2858-4fd8-884a-2f9bfc8eb011?from=github-engineering) |
 | ↳ | Environmental Engineering, Co-op | Ontario | Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/5e189ea6-023e-45c5-8dc8-23a61887a7ec?from=github-engineering) |
-| **Global Infrastructure** | Electrical Designer, Intern | Victoria, BC<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/21f3ea1e-77a5-46c6-8879-388c8c344efc?from=github-engineering) |
+| **Global Infrastructure** | Civil Engineering, Co-op | Toronto, ON | 12 or 16 months | Dec 3 | [Apply ↗](https://coawp.com/go/8f610847-d426-49b4-9303-c688ea8da867?from=github-engineering) |
+| ↳ | Electrical Designer, Intern | Victoria, BC<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/21f3ea1e-77a5-46c6-8879-388c8c344efc?from=github-engineering) |
 | ↳ | Engineering Designer – Bridge, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/0ee136c0-5bba-4871-aa9e-4df102a882d8?from=github-engineering) |
+| ↳ | Engineering Designer – Rail + Transit, Intern | Toronto, ON | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/c8341c9e-2478-4320-9fb0-f77f9c6b5189?from=github-engineering) |
+| ↳ | Engineering Designer – Rail and Transit, Intern | Vancouver, BC | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/f83fd6f8-04f7-4115-9ac6-f4757d304146?from=github-engineering) |
+| ↳ | Mechanical Designer, Intern | Victoria, BC<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/7381e510-5fa2-4e23-872f-eb60d548a439?from=github-engineering) |
 | **Hitachi** | Electro-Mechanical Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Winter, Summer 2027<br><sub>16 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/60015b75-3eaa-4e10-997c-16253bc681f3?from=github-engineering) |
 | **Marmon Holdings** | Materials Engineering, Intern | Bolton, ON | 4 months | Dec 3 | [Apply ↗](https://coawp.com/go/97b880c6-8b7c-45a1-bb54-c3e37886de39?from=github-engineering) |
 | **Nutrien** | Mechanical Engineering, Intern | Saskatchewan | — | Dec 3 | [Apply ↗](https://coawp.com/go/c2f74185-282e-4fd0-b63b-e714cb6b9fbe?from=github-engineering) |
