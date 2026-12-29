@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **555 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **556 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>555 open roles</sub>
+<sub>556 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -56,6 +56,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **CN** | Bridge Assessment Engineer, Intern | Edmonton, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/f101ef55-2c9b-409e-a725-ab43d6ff2684?from=github-engineering) |
 | ↳ | Bridges and Structures, Intern | Edmonton, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/3f02e759-ffdd-4ae5-b43a-4c9f2c45cdcf?from=github-engineering) |
 | **Keyera** | Operations Engineering, Co-op | Fort Saskatchewan, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/d9e9feb5-e9ca-4ee3-8b4f-09451cf5c54f?from=github-engineering) |
+| **Masco Canada** | Continuous Improvement, Intern | St. Thomas, ON | — | Dec 22 | [Apply ↗](https://coawp.com/go/452429e1-99f6-4ce3-abb0-2e40434603ce?from=github-engineering) |
 | **PCL Construction** | Electrical Engineering, Intern | North Vancouver, BC | Summer 2027<br><sub>4 or 8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/1dca708f-530e-4d4f-bd3c-98437bac67e3?from=github-engineering) |
 | ↳ | Estimating, Intern | Edmonton, AB | Summer 2027<br><sub>8 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/cacf071f-cd2e-491f-93fc-ebd8411be7d8?from=github-engineering) |
 | ↳ | Estimating, Intern | Alberta | Summer 2027<br><sub>8 or 12 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/dc0a8a91-96cd-4d5d-9dae-86a9c9e3353b?from=github-engineering) |
