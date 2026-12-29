@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **554 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **555 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Mississauga. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>554 open roles</sub>
+<sub>555 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -51,6 +51,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Municipality of Strathroy-Caradoc** | Engineering & Public Works, Student | Strathroy, ON | Summer 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/507b159a-f6db-4995-850b-2ce34826c01d?from=github-engineering) |
 | **Pharmascience** | QA Inspector, Intern | Dorval, QC | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/f04206c9-fa10-4f47-8b5e-8c48f406aa66?from=github-engineering) |
 | **Aecon** | Engineering, Co-op | Vancouver, BC | 4, 8, 12 or 16 months | Dec 22 | [Apply ↗](https://coawp.com/go/ed27e85b-67bf-44cb-9a2d-67c387c2aa10?from=github-engineering) |
+| **Barr** | Environmental Engineer/​Scientist, Intern | Calgary, AB<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 or 4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/4d71ea6a-876c-4566-86d4-c4906c80385f?from=github-engineering) |
 | **CN** | Bridge Assessment Engineer, Intern | Edmonton, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/f101ef55-2c9b-409e-a725-ab43d6ff2684?from=github-engineering) |
 | ↳ | Bridges and Structures, Intern | Edmonton, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/3f02e759-ffdd-4ae5-b43a-4c9f2c45cdcf?from=github-engineering) |
 | **Keyera** | Operations Engineering, Co-op | Fort Saskatchewan, AB | — | Dec 22 | [Apply ↗](https://coawp.com/go/d9e9feb5-e9ca-4ee3-8b4f-09451cf5c54f?from=github-engineering) |
