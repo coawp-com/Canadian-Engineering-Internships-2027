@@ -2,9 +2,9 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **561 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **564 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
-Top cities: Calgary, Toronto, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
+Top cities: Toronto, Calgary, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
 ## New this week
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>561 open roles</sub>
+<sub>564 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -462,6 +462,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Quality Technician, Co-op | Cambridge, ON | — | Oct 20 | [Apply ↗](https://coawp.com/go/531a0934-3931-418d-89ee-83536f07acb2?from=github-engineering) |
 | **Nutrien** | Drafting Tech, Intern | Saskatchewan | — | Oct 19 | [Apply ↗](https://coawp.com/go/af5385fa-dc37-4c27-87d5-a7f3ee20717e?from=github-engineering) |
 | **Strik, Baldinelli, Moniz** | Electrical Designer, Co-op | London, ON | Summer 2027<br><sub>8 months</sub> | Oct 19 | [Apply ↗](https://coawp.com/go/73e711f6-29d8-41d4-ad8a-9eb9ba66b7b4?from=github-engineering) |
+| **Hitachi** | Field Service, Intern | Kelowna, BC | Summer 2027 | Oct 18 | [Apply ↗](https://coawp.com/go/d9105004-eb54-4a4f-8dd8-8b1cf80393f4?from=github-engineering) |
 | **Thermo Fisher** | Packaging Engineering, Co-op | Mississauga, ON | — | Oct 18 | [Apply ↗](https://coawp.com/go/4904f429-024a-4d60-a7a7-e6fbf2ea8c21?from=github-engineering) |
 | **SiTime** | ASIC Digital Verification Engineer, Co-op | Ottawa, ON | Winter 2027<br><sub>4 months</sub> | Oct 15 | [Apply ↗](https://coawp.com/go/47b076b5-52ff-490b-a785-6d6621252685?from=github-engineering) |
 | ↳ | ASIC Systems Engineer, Co-op | Ottawa, ON | — | Oct 15 | [Apply ↗](https://coawp.com/go/d7e8949b-4fd8-4693-a212-cd5dff18b610?from=github-engineering) |
@@ -480,6 +481,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Stantec** | Water/​Wastewater, Intern | Winnipeg, MB<br>Regina, SK | Summer 2027<br><sub>6 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/9b825c31-b71d-4d2f-9b11-a137ac60d66e?from=github-engineering) |
 | **WSP** | Mechanical Engineering, Intern | Laval, QC | — | Oct 6 | [Apply ↗](https://coawp.com/go/229f4d96-a18e-4301-bd68-5be3ba4c5a1c?from=github-engineering) |
 | **Tenstorrent** | Hardware – AI HW & SoC, Intern | Ottawa, ON<br>Toronto, ON | — | Oct 6 | [Apply ↗](https://coawp.com/go/8902fb7c-9bc8-4297-af4d-2af6c6bd1a0c?from=github-engineering) |
+| **Hitachi** | Electrical Component Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Oct 4 | [Apply ↗](https://coawp.com/go/71e60976-2585-47bb-a2de-a3ab43ac70d3?from=github-engineering) |
 | **Lyft** | Field Quality Engineering – Hardware, Intern<br><sub>Requires French</sub> | Longueuil, QC | — | Oct 2 | [Apply ↗](https://coawp.com/go/eb5f22e4-794e-4acc-a7fe-dd7eb060faa8?from=github-engineering) |
 | ↳ | Hardware Field Quality Engineer, Intern<br><sub>Requires French</sub> | Longueuil, QC | Summer 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/3adbc8ae-9e41-4920-973b-0869e5a3e003?from=github-engineering) |
 | **McElhanney** | Geomatics – Major Projects, Intern | Calgary, AB | Summer 2027<br><sub>4 months</sub> | Oct 2 | [Apply ↗](https://coawp.com/go/e4d8882a-c3df-43a3-9cc2-4c784c463964?from=github-engineering) |
@@ -555,6 +557,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Process Engineering – Bitumen Production & Upgrading, Intern | Fort McMurray, AB | Winter, Summer, Fall 2027<br><sub>8 or 12 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/30e3e53b-dd2a-4ec1-8e59-7cea56e8dbc3?from=github-engineering) |
 | ↳ | Process Engineering – Conventional, Intern | Calgary, AB | Summer 2027<br><sub>8 months</sub> | Aug 17 | [Apply ↗](https://coawp.com/go/2b4ce030-428e-4c7e-88de-bc90ff9dcda0?from=github-engineering) |
 | ↳ | Project Engineering, Intern | Calgary, AB | 4 or 12 months | Aug 17 | [Apply ↗](https://coawp.com/go/2a94f063-f5d5-43ed-8c2a-56c567543d28?from=github-engineering) |
+| **Hitachi** | Electro-Mechanical Engineering, Intern | Toronto, ON<br><sub>Hybrid</sub> | 16 months | Aug 10 | [Apply ↗](https://coawp.com/go/1acf4cb1-b168-4781-886d-74179eaba511?from=github-engineering) |
 | **Alamos Gold** | Engineering, Co-op | Manitoba | 8 or 12 months | Aug 6 | [Apply ↗](https://coawp.com/go/a81f0faf-3d86-43e9-a783-cb8d0859a449?from=github-engineering) |
 
 <p align="right"><sub><a href="#canadian-engineering-internships-2027">Back to top</a></sub></p>
