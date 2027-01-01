@@ -8,15 +8,15 @@ Top cities: Toronto, Calgary, Montréal, Ottawa and Vancouver. Terms: Winter, Su
 
 ## New this week
 
-<sub>The newest 7 of 16 added in the past 7 days</sub>
+<sub>The newest 5 of 25 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **SiTime** | Applications Engineer, Co-op | Ottawa, ON | — | Dec 30 | [Apply ↗](https://coawp.com/go/cfd31ebe-740f-4049-b028-76cda3a11240?from=github-engineering) |
-| **Primary Engineering & Construction** | Student, Co-op | Edmonton, AB | — | Dec 30 | [Apply ↗](https://coawp.com/go/2c6d014e-4ede-45e9-a0d9-e1ac355514da?from=github-engineering) |
-| **Gerdau** | Engineering – Melt Shop, Intern | Whitby, ON | 16 months | Dec 29 | [Apply ↗](https://coawp.com/go/c58abf85-0ebe-4e43-8c96-ec03ff1450c2?from=github-engineering) |
-| **RPM International** | Construction Program, Intern | [Québec, QC](https://coawp.com/go/1d328bdc-ab6e-4198-b75c-e6e69f0bf846?from=github-engineering)<br>[Laval, QC](https://coawp.com/go/d4d84e87-b83f-4c1e-87a6-bf00921b11a5?from=github-engineering)<br>[Vaughan, ON](https://coawp.com/go/d7ebfcbe-4e69-4ce0-aefb-e75cff070859?from=github-engineering) | — | Dec 29 | [Apply ↗](https://coawp.com/go/1d328bdc-ab6e-4198-b75c-e6e69f0bf846?from=github-engineering) |
-| **Eagle Wireless** | Program, Intern | Richmond, BC | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/c20bb564-cf1c-40f7-867b-fc9a30ddc4e2?from=github-engineering) |
+| **Gerdau** | Electrical Engineer, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/1df635a2-5157-44eb-b2f7-e0dc38b28d9c?from=github-engineering) |
+| ↳ | Electrical Engineer, Co-op | Selkirk, MB | 8 months | Dec 31 | [Apply ↗](https://coawp.com/go/c8ce9522-da40-43d2-aa71-b612536437c0?from=github-engineering) |
+| ↳ | Electrical Technologist, Intern | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/cb9fb87b-4081-40f1-a6c6-619c583cedf6?from=github-engineering) |
+| ↳ | Engineering – Melt Shop Operations, Intern | Whitby, ON | 16 months | Dec 31 | [Apply ↗](https://coawp.com/go/324b46be-a4d2-41d2-8edb-a5974c8c7005?from=github-engineering) |
+| ↳ | Environmental Engineer, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/a0a92f43-34ff-4391-84fb-d07cb894a9bc?from=github-engineering) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027)**, the list of every field.
 
@@ -31,6 +31,15 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Gerdau** | Electrical Engineer, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/1df635a2-5157-44eb-b2f7-e0dc38b28d9c?from=github-engineering) |
+| ↳ | Electrical Engineer, Co-op | Selkirk, MB | 8 months | Dec 31 | [Apply ↗](https://coawp.com/go/c8ce9522-da40-43d2-aa71-b612536437c0?from=github-engineering) |
+| ↳ | Electrical Technologist, Intern | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/cb9fb87b-4081-40f1-a6c6-619c583cedf6?from=github-engineering) |
+| ↳ | Engineering – Melt Shop Operations, Intern | Whitby, ON | 16 months | Dec 31 | [Apply ↗](https://coawp.com/go/324b46be-a4d2-41d2-8edb-a5974c8c7005?from=github-engineering) |
+| ↳ | Environmental Engineer, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/a0a92f43-34ff-4391-84fb-d07cb894a9bc?from=github-engineering) |
+| ↳ | Materials Science – Quality Control, Intern | Whitby, ON | Summer 2027<br><sub>16 months</sub> | Dec 31 | [Apply ↗](https://coawp.com/go/e9ffe9cf-0bce-4443-a2bb-8c26542f330b?from=github-engineering) |
+| ↳ | Mechanical Engineer Technologist, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/7c0f65a6-4de7-4a3d-92f1-e2b683f9c5d2?from=github-engineering) |
+| ↳ | Mechanical Engineer, Co-op | Selkirk, MB | 8 months | Dec 31 | [Apply ↗](https://coawp.com/go/6b4d38cc-c743-4de7-b818-17544bbd177f?from=github-engineering) |
+| ↳ | Mechanical Engineer, Co-op | Selkirk, MB | — | Dec 31 | [Apply ↗](https://coawp.com/go/c571b5d2-3721-4c01-a6de-9727bd21ddfd?from=github-engineering) |
 | **SiTime** | Applications Engineer, Co-op | Ottawa, ON | — | Dec 30 | [Apply ↗](https://coawp.com/go/cfd31ebe-740f-4049-b028-76cda3a11240?from=github-engineering) |
 | **Primary Engineering & Construction** | Student, Co-op | Edmonton, AB | — | Dec 30 | [Apply ↗](https://coawp.com/go/2c6d014e-4ede-45e9-a0d9-e1ac355514da?from=github-engineering) |
 | **Gerdau** | Engineering – Melt Shop, Intern | Whitby, ON | 16 months | Dec 29 | [Apply ↗](https://coawp.com/go/c58abf85-0ebe-4e43-8c96-ec03ff1450c2?from=github-engineering) |
@@ -300,15 +309,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Automations Engineering, Intern | Toronto, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/b3f4fe7c-25c2-4168-812c-e299f636a570?from=github-engineering) |
 | ↳ | Engineering, Intern | Toronto, ON | 16 months | Dec 3 | [Apply ↗](https://coawp.com/go/a2b9666a-8a62-4092-96bb-c47910def2a8?from=github-engineering) |
 | ↳ | Manufacturing CI, Intern | Toronto, ON | — | Dec 3 | [Apply ↗](https://coawp.com/go/5d73832a-cf4f-4a54-ba69-c6bfee8d6820?from=github-engineering) |
-| **Gerdau** | Electrical Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/1df635a2-5157-44eb-b2f7-e0dc38b28d9c?from=github-engineering) |
-| ↳ | Electrical Engineer, Co-op | Selkirk, MB | 8 months | Dec 2 | [Apply ↗](https://coawp.com/go/c8ce9522-da40-43d2-aa71-b612536437c0?from=github-engineering) |
-| ↳ | Electrical Technologist, Intern | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/cb9fb87b-4081-40f1-a6c6-619c583cedf6?from=github-engineering) |
-| ↳ | Engineering – Melt Shop Operations, Intern | Whitby, ON | 16 months | Dec 2 | [Apply ↗](https://coawp.com/go/324b46be-a4d2-41d2-8edb-a5974c8c7005?from=github-engineering) |
-| ↳ | Environmental Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/a0a92f43-34ff-4391-84fb-d07cb894a9bc?from=github-engineering) |
-| ↳ | Materials Science – Quality Control, Intern | Whitby, ON | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/e9ffe9cf-0bce-4443-a2bb-8c26542f330b?from=github-engineering) |
-| ↳ | Mechanical Engineer Technologist, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/7c0f65a6-4de7-4a3d-92f1-e2b683f9c5d2?from=github-engineering) |
-| ↳ | Mechanical Engineer, Co-op | Selkirk, MB | 8 months | Dec 2 | [Apply ↗](https://coawp.com/go/6b4d38cc-c743-4de7-b818-17544bbd177f?from=github-engineering) |
-| ↳ | Mechanical Engineer, Co-op | Selkirk, MB | — | Dec 2 | [Apply ↗](https://coawp.com/go/c571b5d2-3721-4c01-a6de-9727bd21ddfd?from=github-engineering) |
 | **Nutrien** | Hoist & Shaft, Co-op | Saskatchewan | Summer 2027<br><sub>16 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/8558d019-591e-4f1c-b110-a05d79e19ff1?from=github-engineering) |
 | **Blue Robotics** | Electronics Design, Co-op | Victoria, BC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/cd045d4f-a727-4edd-98bf-02ad7e3595f3?from=github-engineering) |
 | ↳ | Mechanical Design, Co-op | Victoria, BC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/0441703f-10be-463b-a9df-313ed81b50df?from=github-engineering) |
