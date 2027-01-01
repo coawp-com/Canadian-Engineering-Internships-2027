@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **575 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **572 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>575 open roles</sub>
+<sub>572 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -151,7 +151,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **City of Ottawa** | Engineering Assistant – Transit, Co-op | Ottawa, ON | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/448b9d00-2bc3-40a4-b47e-b11e61e3d278?from=github-engineering) |
 | ↳ | Engineering Assistant, Co-op | Ottawa, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/49e33a3f-7508-4438-a71e-3259abd8bc0b?from=github-engineering) |
 | **FortisBC** | Engineering, Mechanical – Stations, Co-op | Surrey, BC | Summer 2027<br><sub>8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/f7dddc22-136f-4083-9858-18b3281cdd0e?from=github-engineering) |
-| **Kiewit** | Geotechnical Engineering, Intern | [Burnaby, BC](https://coawp.com/go/7b4ccd91-f9a6-4288-831d-31d3f9a06321?from=github-engineering)<br>[Oakville, ON](https://coawp.com/go/8ec5d158-7fa3-4ba1-9c39-cad3c6414e11?from=github-engineering)<br>[Laval, QC](https://coawp.com/go/b87ba0d2-d8b7-4d1b-938a-a7bab80b3afd?from=github-engineering) | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/7b4ccd91-f9a6-4288-831d-31d3f9a06321?from=github-engineering) |
+| **Kiewit** | Geotechnical Engineering, Intern | [Burnaby, BC](https://coawp.com/go/7b4ccd91-f9a6-4288-831d-31d3f9a06321?from=github-engineering)<br>[Laval, QC](https://coawp.com/go/b87ba0d2-d8b7-4d1b-938a-a7bab80b3afd?from=github-engineering) | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/7b4ccd91-f9a6-4288-831d-31d3f9a06321?from=github-engineering) |
 | ↳ | Integrative Engineering (IETS), Intern | Oakville, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/a9f014ed-ac1a-46a8-881a-86c09a0b28d6?from=github-engineering) |
 | **Marvell** | Analog Layout, Co-op | Vancouver, BC | — | Dec 17 | [Apply ↗](https://coawp.com/go/c382a61f-842c-4687-b253-3f8e976d5ca4?from=github-engineering) |
 | ↳ | Design Verification, Intern | Ottawa, ON | — | Dec 17 | [Apply ↗](https://coawp.com/go/52425460-c6c4-4780-84b3-fb79e03999fe?from=github-engineering) |
@@ -234,7 +234,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Nutrien** | Electrical Engineering, Co-op | Lanigan, SK | Summer 2027<br><sub>16 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/b4cd1de0-38ac-48b5-9f58-0d983a465211?from=github-engineering) |
 | **Terrestrial Energy** | Civil Engineering, Intern | Oakville, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/b8c61ac6-ff67-47c4-ae14-05b1de288761?from=github-engineering) |
 | ↳ | Reactor Physics – Nuclear Engineering, Intern | Oakville, ON<br><sub>Hybrid</sub> | Summer 2027<br><sub>16 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/bf02ef11-4f00-419f-bbf5-02b077d974a8?from=github-engineering) |
-| **SaskPower** | Engineering, Intern | Saskatchewan | Summer 2027<br><sub>4 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/66bb4b37-2d4c-4733-baa0-e2831b48e267?from=github-engineering) |
 | **Maya HTT** | Thermal Simulation, Intern | Montréal, QC<br><sub>Hybrid</sub> | 4 months | Dec 11 | [Apply ↗](https://coawp.com/go/77979148-3bda-45c1-b974-ba7e68c27c13?from=github-engineering) |
 | ↳ | Thermal Simulation, Co-op | Montréal, QC<br><sub>Hybrid</sub> | 4 months | Dec 11 | [Apply ↗](https://coawp.com/go/961cb018-f23a-4a96-a260-38f969fb73a8?from=github-engineering) |
 | **Canadian Natural Resources** | Production Engineering – Conventional/​Thermal, Intern | Calgary, AB | Fall 2027<br><sub>4, 8 or 12 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/c3feb050-c833-4085-b96b-aaafbe13a80d?from=github-engineering) |
@@ -359,7 +358,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | ↳ | Electrical Engineering, Co-op | Sparwood, BC<br>Elkford, BC | Summer 2027<br><sub>8 or 12 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/93952652-6066-499e-a677-659db296670c?from=github-engineering) |
 | **AECOM** | Civil Engineering, Intern | Saskatoon, SK | 4 or 16 months | Nov 26 | [Apply ↗](https://coawp.com/go/4c390dde-f16e-4723-92c5-99f0de5f49f8?from=github-engineering) |
 | **WSP** | Mechanical Engineering, Intern<br><sub>Requires French</sub> | Montréal, QC<br>Sherbrooke, QC | — | Nov 26 | [Apply ↗](https://coawp.com/go/95d939b0-134b-4243-bc18-4b4153865a49?from=github-engineering) |
-| **CPKC** | Test Department, Co-op | Winnipeg, MB | — | Nov 25 | [Apply ↗](https://coawp.com/go/7d47a190-2032-4d4a-b869-66c54a3ede75?from=github-engineering) |
 | **Canadian Natural Resources** | Geotechnical Engineering, Intern | Calgary, AB<br>Fort McMurray, AB | Summer, Fall 2027<br><sub>12 months</sub> | Nov 25 | [Apply ↗](https://coawp.com/go/00ec211f-02c2-4843-8f39-d9797ab11433?from=github-engineering) |
 | **Nutrien** | Mine Engineering, Intern | Saskatchewan | — | Nov 24 | [Apply ↗](https://coawp.com/go/8739fd95-be7e-4cea-836e-475169009328?from=github-engineering) |
 | **Keolis Canada** | Railway Research and Engineering, Intern | Montréal, QC | 4 or 12 months | Nov 24 | [Apply ↗](https://coawp.com/go/54c1330c-e196-45b8-863f-b5b31fb0051d?from=github-engineering) |
