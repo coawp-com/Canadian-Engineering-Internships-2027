@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **571 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **572 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>571 open roles</sub>
+<sub>572 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -55,6 +55,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Aecon** | Construction Coordinator, Co-op | Toronto, ON | — | Dec 24 | [Apply ↗](https://coawp.com/go/0fb99cc9-1079-40b0-a578-744fb89e4cb1?from=github-engineering) |
 | **QSL** | Civil Engineering, Intern | Québec, QC | — | Dec 24 | [Apply ↗](https://coawp.com/go/7782f33f-b4b7-46ac-bac5-714d1cda384f?from=github-engineering) |
 | **Aecon** | Project Coordinator, Co-op | Hamilton, ON | Summer 2027<br><sub>8 or 12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/f2a5e346-f0b0-454f-97e3-be8e2293fede?from=github-engineering) |
+| **Bird Construction** | Project Coordinator, Student | Edmonton, AB<br>Saskatoon, SK<br><sub>+3 more</sub> | Summer 2027<br><sub>4 or 8 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/8e70c2c9-8f87-4791-9363-e18ea40297d6?from=github-engineering) |
 | **CN** | Capital Planning, Intern | Edmonton, AB | — | Dec 23 | [Apply ↗](https://coawp.com/go/bce9111b-54cb-4332-9f0e-6baa0eefdd59?from=github-engineering) |
 | ↳ | PW Officer – Track Agent, Intern | [Vancouver, BC](https://coawp.com/go/e0220c4f-ac0c-473e-84e9-f3039428b86a?from=github-engineering)<br>[Edmonton, AB](https://coawp.com/go/d8995226-51fd-4b19-bb95-8f80a98d5ab7?from=github-engineering) | — | Dec 23 | [Apply ↗](https://coawp.com/go/e0220c4f-ac0c-473e-84e9-f3039428b86a?from=github-engineering) |
 | **Gerdau** | Engineering Department, Intern | Whitby, ON | 16 months | Dec 23 | [Apply ↗](https://coawp.com/go/a8eac718-fbd5-41d0-bc3f-d0ced4414f09?from=github-engineering) |
