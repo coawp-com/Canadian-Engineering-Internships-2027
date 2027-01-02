@@ -2,7 +2,7 @@
 
 # Canadian Engineering Internships 2027
 
-Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **573 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Winter 2027 engineering internships and co-ops in Canada, in mechanical, electrical, civil, chemical, manufacturing and hardware engineering. **572 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: Toronto, Calgary, Montréal, Ottawa and Vancouver. Terms: Winter, Summer and Fall 2027, mostly 4, 8, 12 or 16 months long.
 
@@ -27,7 +27,7 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 
 ## Engineering
 
-<sub>573 open roles</sub>
+<sub>572 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -163,7 +163,6 @@ Also see the lists for [tech](https://github.com/coawp-com/Canadian-Tech-Interns
 | **Fleetway** | Electrical, Co-op | Halifax, NS | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/df648fc0-97af-4a5e-b5a5-4297046fcd15?from=github-engineering) |
 | **J.D. Irving** | Electrical, Co-op | Halifax, NS | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/b57e661c-fa5c-426d-95f6-70fd79605901?from=github-engineering) |
 | **WSP** | Engineer – Bridge Structures, Intern | Laval, QC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/63d431d6-2fd5-4045-a421-64af87147483?from=github-engineering) |
-| ↳ | Geotechnical Engineering, Intern | Ottawa, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/11a78549-d300-4d86-8826-12e598a7db8c?from=github-engineering) |
 | ↳ | Structural Engineering, Co-op | Ottawa, ON | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/45b7a2e5-4bc0-4add-99b2-d6d75a836560?from=github-engineering) |
 | **Cyclic Materials** | Operations – Metallurgy, Intern | Kingston, ON | Winter 2027<br><sub>12 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/e2393eaa-f829-4e15-af26-73c77336fcf3?from=github-engineering) |
 | **WSP** | Civil Engineering, Intern | Fredericton, NB | Summer 2027<br><sub>4 or 8 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/7e5e9a37-4302-4c90-ad4c-7b363dbddeae?from=github-engineering) |
